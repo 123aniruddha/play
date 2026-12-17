@@ -76,8 +76,11 @@ jobs:
         run: npx playwright install --with-deps
 
       # Step 5: Execute Playwright tests
-      - name: Run Playwright tests --headed
-        run: npx playwright test tests/ClientApp.spec.js --headed
+      # Step 5: Execute Playwright tests
+      - name: Run Playwright tests
+        run: npx playwright test --config=playwright.config.js tests/ClientApp.spec.js
+      # - name: Run Playwright tests --headed
+      #   run: npx playwright test tests/ClientApp.spec.js --headed
         #npx playwright test --config=playwright.config.js
 
       # Step 6: Upload Playwright HTML report
