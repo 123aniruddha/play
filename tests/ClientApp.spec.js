@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 
 
 
-test.only('@Webst Client App login', async ({ page }) => {
+test.only('@Webst Client App loginee', async ({ page }) => {
    //js file- Login js, DashboardPage
    const email = "anshikaw@yahoo.com";
    const productName = 'ZARA COAT 3';
@@ -63,8 +63,11 @@ test.only('@Webst Client App login', async ({ page }) => {
          break;
       }
    }
+   page.pause();
    const orderIdDetails = await page.locator(".col-text").textContent();
+   page.pause();
    expect(orderId.includes(orderIdDetails)).toBeTruthy();
+
 
 });
 
