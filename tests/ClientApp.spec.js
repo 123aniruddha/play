@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 
 
 
-test.only('@Webst Client App loginee', async ({ page }) => {
+test.only('@Webst Client App logine', async ({ page }) => {
    //js file- Login js, DashboardPage
    const email = "anshikaw@yahoo.com";
    const productName = 'ZARA COAT 3';
