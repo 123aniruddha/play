@@ -21,7 +21,7 @@ const config = {
         actionTimeout: 5000,
         navigationTimeout : 6000,
         browserName : 'webkit',
-        headless : true,
+       // headless : true,
         screenshot : 'off',
         trace : 'on',//off,on 
         ...devices['iPhone 11'],    

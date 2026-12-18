@@ -19,6 +19,7 @@ const config = {
 
     browserName : 'chromium',
     headless : true,
+    //headless: !!process.env.CI,
     screenshot : 'on',
     trace : 'on',//off,on
     
